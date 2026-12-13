@@ -563,7 +563,7 @@
         </div>
       </div>
 
-      <!-- 50 Minute Fight Overall Progress -->
+      <!-- 57 Minute Fight Overall Progress -->
       <div class="overall-progress-box">
         <div class="overall-progress-labels">
           <span>Fight Elapsed</span>
@@ -593,7 +593,7 @@
     <section class="stages-card">
       <div class="stages-header">
         <span>Fight Agenda (14 Stages)</span>
-        <span style="font-size:0.75rem; color:var(--text-muted); font-weight:500;">50 MIN TOTAL</span>
+        <span style="font-size:0.75rem; color:var(--text-muted); font-weight:500;">57 MIN TOTAL</span>
       </div>
       <div class="stage-list" id="stageList"></div>
     </section>
@@ -741,7 +741,7 @@
         ringProgress.style.stroke = 'var(--univalle-red)';
       }
 
-      // Overall 50-min Progress Bar
+      // Overall 57-min Progress Bar
       const overallElapsed = calculateElapsedTotal();
       overallTimeText.textContent = `${formatTime(overallElapsed)} / 50:00`;
       const overallPercentage = Math.min(100, (overallElapsed / TOTAL_FIGHT_DURATION) * 100);
