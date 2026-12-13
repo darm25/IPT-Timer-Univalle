@@ -616,18 +616,18 @@
     const STAGES = [
       { id: 1, name: "Preparation of all teams", duration: 300 },
       { id: 2, name: "Presentation of the report by the Reporter", duration: 600 },
-      { id: 3, name: "Clarifying questions from the Opponent to the Reporter", duration: 60 },
-      { id: 4, name: "Preparation of the Opponent", duration: 120 },
+      { id: 3, name: "Clarifying questions from the Opponent to the Reporter", duration: 120 },
+      { id: 4, name: "Preparation of the Opponent", duration: 180 },
       { id: 5, name: "The Opponent's speech", duration: 300 },
       { id: 6, name: "Discussion between the Reporter and the Opponent", duration: 300 },
-      { id: 7, name: "Clarifying questions from the Reviewer to the Reporter and Opponent", duration: 60 },
+      { id: 7, name: "Clarifying questions from the Reviewer to the Reporter and Opponent", duration: 120 },
       { id: 8, name: "Preparation of the Reviewer", duration: 60 },
       { id: 9, name: "The Reviewer's speech", duration: 180 },
-      { id: 10, name: "Discussion between the Reviewer, Reporter, and Opponent", duration: 180 },
+      { id: 10, name: "Discussion between the Reviewer, Reporter, and Opponent", duration: 240 },
       { id: 11, name: "General discussion between the teams", duration: 300 },
       { id: 12, name: "Concluding remarks by the Reporter", duration: 60 },
-      { id: 13, name: "Questions from the Jury", duration: 300 },
-      { id: 14, name: "Everyone's comments", duration: 180 }
+      { id: 13, name: "Questions from the Jury", duration: 360 },
+      { id: 14, name: "Everyone's comments", duration: 300 }
     ];
 
     const TOTAL_FIGHT_DURATION = STAGES.reduce((acc, s) => acc + s.duration, 0); // 3000 sec = 50 min
