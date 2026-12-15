@@ -529,7 +529,7 @@
         </svg>
         <div class="header-text">
           <h1 class="header-title">Semillero IPT Univalle</h1>
-          <p class="header-subtitle">Physics Fight Timer • 57 Min Format</p>
+          <p class="header-subtitle">Physics Fight Timer • 47 Min Format</p>
         </div>
       </div>
 
@@ -563,11 +563,11 @@
         </div>
       </div>
 
-      <!-- 57 Minute Fight Overall Progress -->
+      <!-- 47 Minute Fight Overall Progress -->
       <div class="overall-progress-box">
         <div class="overall-progress-labels">
           <span>Fight Elapsed</span>
-          <span id="overallTimeText">00:00 / 57:00</span>
+          <span id="overallTimeText">00:00 / 47:00</span>
         </div>
         <div class="overall-bar-track">
           <div class="overall-bar-fill" id="overallBarFill"></div>
@@ -593,7 +593,7 @@
     <section class="stages-card">
       <div class="stages-header">
         <span>Fight Agenda (14 Stages)</span>
-        <span style="font-size:0.75rem; color:var(--text-muted); font-weight:500;">57 MIN TOTAL</span>
+        <span style="font-size:0.75rem; color:var(--text-muted); font-weight:500;">47 MIN TOTAL</span>
       </div>
       <div class="stage-list" id="stageList"></div>
     </section>
@@ -620,17 +620,13 @@
       { id: 4, name: "Preparation of the Opponent", duration: 180 },
       { id: 5, name: "The Opponent's speech", duration: 300 },
       { id: 6, name: "Discussion between the Reporter and the Opponent", duration: 300 },
-      { id: 7, name: "Clarifying questions from the Reviewer to the Reporter and Opponent", duration: 120 },
-      { id: 8, name: "Preparation of the Reviewer", duration: 60 },
-      { id: 9, name: "The Reviewer's speech", duration: 180 },
-      { id: 10, name: "Discussion between the Reviewer, Reporter, and Opponent", duration: 240 },
-      { id: 11, name: "General discussion between the teams", duration: 300 },
-      { id: 12, name: "Concluding remarks by the Reporter", duration: 60 },
-      { id: 13, name: "Questions from the Jury", duration: 360 },
-      { id: 14, name: "Everyone's comments", duration: 300 }
+      { id: 7, name: "General discussion between the teams", duration: 300 },
+      { id: 8, name: "Concluding remarks by the Reporter", duration: 60 },
+      { id: 9, name: "Questions from the Jury", duration: 360 },
+      { id: 10, name: "Everyone's comments", duration: 300 }
     ];
 
-    const TOTAL_FIGHT_DURATION = STAGES.reduce((acc, s) => acc + s.duration, 0); // 3420 sec = 57 min
+    const TOTAL_FIGHT_DURATION = STAGES.reduce((acc, s) => acc + s.duration, 0); // 3420 sec = 47 min
     const RING_CIRCUMFERENCE = 2 * Math.PI * 130; // ~816.8
 
     // State Variables
@@ -741,9 +737,9 @@
         ringProgress.style.stroke = 'var(--univalle-red)';
       }
 
-      // Overall 57-min Progress Bar
+      // Overall 47-min Progress Bar
       const overallElapsed = calculateElapsedTotal();
-      overallTimeText.textContent = `${formatTime(overallElapsed)} / 57:00`;
+      overallTimeText.textContent = `${formatTime(overallElapsed)} / 47:00`;
       const overallPercentage = Math.min(100, (overallElapsed / TOTAL_FIGHT_DURATION) * 100);
       overallBarFill.style.width = `${overallPercentage}%`;
 
